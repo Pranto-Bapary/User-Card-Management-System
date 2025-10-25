@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* in index.css or global.css */
+.Toastify__toast-container {
+  z-index: 9999 !important;
+}
