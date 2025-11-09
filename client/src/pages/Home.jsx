@@ -16,7 +16,7 @@ export const Home = () => {
 
   useEffect(() => {
     getAllUsers();
-  }, []);
+  }, [allUsers]);
 
   return (
     <div className="flex gap-5 justify-center flex-wrap">
